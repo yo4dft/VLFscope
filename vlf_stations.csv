@@ -1,0 +1,44 @@
+frequency_khz,frequency_hz,callsign,site,country,region,band,source,status_notes
+15.1,15100,HWU,Rosnay,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+16.3,16300,VTX1,South Vijayanarayanam,India,Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+16.4,16400,JXN,Novik,Norway,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+16.8,16800,FTA,Sainte-Assise,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+17.0,17000,VTX2,South Vijayanarayanam,India,Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+17.2,17200,SAQ,Grimeton (ITU table spelling: Crimton),Sweden,Europe,VLF,ITU-R RS.2456-1 Table 3,ITU lists Crimton; known site name commonly rendered Grimeton. Verify before operational identification
+18.2,18200,VTX3,South Vijayanarayanam,India,Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+18.3,18300,HWU,Rosnay,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+19.1,19100,HWU,Rosnay,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+19.2,19200,VTX4,South Vijayanarayanam,India,Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; operational status not independently verified
+19.6,19600,GBZ,Anthorn,United Kingdom,Europe,VLF,ITU-R RS.2456-1 Table 3,ITU published frequency; sources sometimes report 19.58 kHz
+20.269,20269,ICV,Isola di Tavolara,Italy,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+20.9,20900,FTA,Sainte-Assise,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+21.75,21750,HWU,Rosnay,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+22.1,22100,GQD,Skelton,United Kingdom,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+22.2,22200,JJI,Ebino,Japan,Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; other sources sometimes list 22.1 kHz
+22.6,22600,HWU,Rosnay,France,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+23.4,23400,DHO38,Rhauderfehn,Germany,Europe,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023
+26.69,26690,TBB,Bafa,Turkey,Europe/Asia,VLF,ITU-R RS.2456-1 Table 3,Documented in ITU 2023; Turkey transcontinental
+37.5,37500,NRK,Grindavik,Iceland,Europe,LF,ITU-R RS.2456-1 Table 3,Outside VLF proper; included because receiver range extends to 48 kHz
+40.0,40000,JJY-40,"Mount Ootakadoya, Fukushima",Japan,Asia,LF,ITU-R RS.2456-1 Table 3,Outside VLF proper; included because receiver range extends to 48 kHz
+40.4,40400,SRC,Varberg,Sweden,Europe,LF,ITU-R RS.2456-1 Table 3,ITU table gives 40.4 k; included in 0–48 kHz coverage
+45.9,45900,NSY,Niscemi,Italy,Europe,LF,ITU-R RS.2456-1 Table 3,ITU table gives 45.9 k; included in 0–48 kHz coverage
+20.6,20600,3SB,Datong,China,Asia,VLF,Secondary list: List of VLF transmitters,Secondary-source listing; verify current operation and exact assignment
+20.6,20600,3SA,Changde,China,Asia,VLF,Secondary list: List of VLF transmitters,Secondary-source listing; verify current operation and exact assignment
+24.1,24100,Mokpo (unconfirmed call sign),Mokpo,South Korea,Asia,VLF,Secondary list: List of VLF transmitters,Secondary-source listing; call sign not specified; verify current operation
+25.0,25000,UNID25,Mokpo,South Korea,Asia,VLF,ITU-R RS.2456-1 Table 3,ITU marks transmitter unid25; operational status not independently verified
+26.0,26000,DG2,Dimona,Israel,Asia,VLF,Secondary list: List of VLF transmitters,Secondary-source listing; verify current operation
+29.7,29700,DG2,Dimona,Israel,Asia,VLF,Secondary list: List of VLF transmitters,Secondary-source listing; verify current operation
+11.904761899999999,11904.7619,ALPHA F1,Novosibirsk / Krasnodar / El'ban,Russia,Asia,VLF,AGU 2019; ITU-R RS.2186,Shared Alpha-system frequency; pulse slots distinguish transmitters. Current operation supported by 2018 study; not a live status check.
+12.648809499999999,12648.8095,ALPHA F2,Novosibirsk / Krasnodar / El'ban,Russia,Asia,VLF,AGU 2019; ITU-R RS.2186,Shared Alpha-system frequency; pulse slots distinguish transmitters. Current operation supported by 2018 study; not a live status check.
+14.8809524,14880.9524,ALPHA F3,Novosibirsk / Krasnodar / El'ban,Russia,Asia,VLF,AGU 2019; ITU-R RS.2186,Shared Alpha-system frequency; pulse slots distinguish transmitters. Current operation supported by 2018 study; not a live status check.
+12.090773800000001,12090.7738,ALPHA F4,Revda,Russia,Europe,VLF,AGU 2019; TransNav 2022,Additional Alpha frequency; Revda described as intermittent/rare.
+12.0442708,12044.2708,ALPHA F5,Seyda,Russia,Europe,VLF,TransNav 2022; secondary lists,Additional Alpha frequency; current use not verified.
+14.8810913,14881.0913,ALPHA F3p,Novosibirsk / Revda / Seyda,Russia,Asia/Europe,VLF,TransNav 2022; secondary lists,Alternate/plus frequency reported; current use not verified.
+20.5,20500,RJH63 / RJH69,Krasnodar / Molodechno,Russia / Belarus,Europe,VLF,VLF transmitter list (secondary),Historical time-signal listing; schedule and current operation not verified.
+23.0,23000,RJH77 / RJH86,Arkhangelsk / Bishkek,Russia / Kyrgyzstan,Europe/Asia,VLF,VLF transmitter list (secondary),Historical time-signal listing; schedule and current operation not verified.
+25.0,25000,RJH90,Nizhny Novgorod,Russia,Europe,VLF,VLF transmitter list (secondary),Historical time-signal listing; schedule and current operation not verified.
+25.5,25500,RAB99,Khabarovsk,Russia,Asia,VLF,VLF transmitter list (secondary),Historical time-signal listing; schedule and current operation not verified.
+17.9,17900,RDL,Moscow,Russia,Europe,VLF,VLF transmitter list (secondary),Older listing; exact assignments and current operation unverified.
+18.1,18100,RDL / RLO / RKS,Various listed sites,Russia / Belarus,Europe,VLF,VLF transmitter list (secondary),Older listing with uncertain site/callsign associations; not verified.
+18.9,18900,RDL / RKS,Moscow,Russia,Europe,VLF,VLF transmitter list (secondary),Older listing; exact assignments and current operation unverified.
+21.1,21100,RDL,Krasnodar / Tashkent,Russia / Uzbekistan,Europe/Asia,VLF,VLF transmitter list (secondary),Older listing; exact assignments and current operation unverified.
