@@ -1,0 +1,6 @@
+VLFscope
+Copyright © 2026 Moldovanu Cristian Carsium.
+
+The project source code is licensed under GNU GPL version 3.0; see LICENSE.
+The user guide is included as project documentation. Confirm any third-party
+code, datasets, and assets' applicable terms before redistribution.
